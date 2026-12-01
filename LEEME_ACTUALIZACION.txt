@@ -1,0 +1,12 @@
+SUPER CUCHA - PROYECTO ACTUALIZADO
+
+Base utilizada: el ZIP mas reciente enviado por el usuario.
+
+Cambios realizados:
+- km35.jpg: reemplazada por la fachada nueva aprobada, con logo SUPER CUCHA, BARRIO NICOLE, KM 35 e Instagram.
+- carta-combos.jpeg: reemplazada por la nueva carta de combos de bebidas.
+- carta-tragos.png: reemplazada por la nueva carta de tragos.
+- Pack Speed XL: se conserva el precio de $33.000 que ya estaba correcto en esta base.
+- Promocion del vino Colon: no aparece en esta base, por lo que no fue necesario quitar nada.
+
+No se modifico el diseño, la estructura ni el resto de las secciones de la web.
